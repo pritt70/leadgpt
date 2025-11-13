@@ -3,13 +3,102 @@
 :root {
   --background: #ffffff;
   --foreground: #313131;
+  --border-colour: #d9d9d9;
+  --primary: #6f5ded;
+  --secondary: #313131;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: "Inter", Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter), "Inter", sans-serif;
   font-weight: 400;
   font-style: normal;
   font-size: 16px;
+  letter-spacing: -4%;
+}
+
+p {
+  font-size: 1rem;
+}
+button,
+a {
+  cursor: pointer;
+}
+
+/* colour */
+.border-colour {
+  border-color: var(--border-colour);
+}
+.text-primary {
+  color: var(--primary);
+}
+.bg-primary {
+  background-color: var(--primary);
+}
+.text-secondary {
+  color: var(--secondary);
+}
+.bg-secondary {
+  background-color: var(--secondary);
+}
+
+/* icons */
+.icon {
+  display: inline-block;
+  width: 1.5rem;
+  height: 1.5rem;
+  mask-repeat: no-repeat;
+  -webkit-mask-repeat: no-repeat;
+  mask-position: center;
+  -webkit-mask-position: center;
+  mask-size: contain;
+  -webkit-mask-size: contain;
+  background-color: currentColor;
+}
+
+/* sidebar */
+.icon-colleps {
+  -webkit-mask-image: url("/assets/icons/sidebar/colleps.svg");
+  mask-image: url("/assets/icons/sidebar/colleps.svg");
+}
+.icon-dashboard {
+  -webkit-mask-image: url("/assets/icons/sidebar/dashboard.svg");
+  mask-image: url("/assets/icons/sidebar/dashboard.svg");
+}
+.icon-campaigns {
+  -webkit-mask-image: url("/assets/icons/sidebar/campaigns.svg");
+  mask-image: url("/assets/icons/sidebar/campaigns.svg");
+}
+.icon-inbox {
+  -webkit-mask-image: url("/assets/icons/sidebar/inbox.svg");
+  mask-image: url("/assets/icons/sidebar/inbox.svg");
+}
+.icon-senders {
+  -webkit-mask-image: url("/assets/icons/sidebar/senders.svg");
+  mask-image: url("/assets/icons/sidebar/senders.svg");
+}
+.icon-playbook {
+  -webkit-mask-image: url("/assets/icons/sidebar/playbook.svg");
+  mask-image: url("/assets/icons/sidebar/playbook.svg");
+}
+.icon-statistics {
+  -webkit-mask-image: url("/assets/icons/sidebar/statistics.svg");
+  mask-image: url("/assets/icons/sidebar/statistics.svg");
+}
+.icon-analytics {
+  -webkit-mask-image: url("/assets/icons/sidebar/analytics.svg");
+  mask-image: url("/assets/icons/sidebar/analytics.svg");
+}
+.icon-integration {
+  -webkit-mask-image: url("/assets/icons/sidebar/integrations.svg");
+  mask-image: url("/assets/icons/sidebar/integrations.svg");
+}
+.icon-knowledge {
+  -webkit-mask-image: url("/assets/icons/sidebar/knowledge-base.svg");
+  mask-image: url("/assets/icons/sidebar/knowledge-base.svg");
+}
+.icon-help-support {
+  -webkit-mask-image: url("/assets/icons/sidebar/help-support.svg");
+  mask-image: url("/assets/icons/sidebar/help-support.svg");
 }
