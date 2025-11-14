@@ -6,6 +6,7 @@
   --border-colour: #d9d9d9;
   --primary: #6f5ded;
   --secondary: #313131;
+  --black-500: #6C6C6C;
 }
 
 body {
@@ -41,6 +42,12 @@ a {
 }
 .bg-secondary {
   background-color: var(--secondary);
+}
+.text-black-500 {
+  color: var(--black-500);
+}
+.bg-black-500 {
+  background-color: var(--black-500);
 }
 
 /* icons */
@@ -101,4 +108,49 @@ a {
 .icon-help-support {
   -webkit-mask-image: url("/assets/icons/sidebar/help-support.svg");
   mask-image: url("/assets/icons/sidebar/help-support.svg");
+}
+
+.icon-notification {
+  -webkit-mask-image: url("/assets/icons/notification.svg");
+  mask-image: url("/assets/icons/notification.svg");
+}
+.icon-filter {
+  -webkit-mask-image: url("/assets/icons/filter.svg");
+  mask-image: url("/assets/icons/filter.svg");
+}
+.icon-arrow-down {
+  -webkit-mask-image: url("/assets/icons/arrow-down.svg");
+  mask-image: url("/assets/icons/arrow-down.svg");
+}
+.icon-grid {
+  -webkit-mask-image: url("/assets/icons/grid.svg");
+  mask-image: url("/assets/icons/grid.svg");
+}
+.icon-people {
+  -webkit-mask-image: url("/assets/icons/people.svg");
+  mask-image: url("/assets/icons/people.svg");
+}
+.icon-people-currect {
+  -webkit-mask-image: url("/assets/icons/people-currect.svg");
+  mask-image: url("/assets/icons/people-currect.svg");
+}
+.icon-sequence {
+  -webkit-mask-image: url("/assets/icons/sequence.svg");
+  mask-image: url("/assets/icons/sequence.svg");
+}
+.icon-lead-rate {
+  -webkit-mask-image: url("/assets/icons/lead-rate.svg");
+  mask-image: url("/assets/icons/lead-rate.svg");
+}
+.icon-mail {
+  -webkit-mask-image: url("/assets/icons/mail.svg");
+  mask-image: url("/assets/icons/mail.svg");
+}
+.icon-meet {
+  -webkit-mask-image: url("/assets/icons/meet.svg");
+  mask-image: url("/assets/icons/meet.svg");
+}
+.icon-left-arrow {
+  -webkit-mask-image: url("/assets/icons/left-arrow.svg");
+  mask-image: url("/assets/icons/left-arrow.svg");
 }

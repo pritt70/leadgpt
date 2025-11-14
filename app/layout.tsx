@@ -14,12 +14,14 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
-      <body className={`${inter.variable} antialiased flex min-h-screen`}>
-        <Sidebar />
-        <div className="flex-1 flex flex-col">
-          <Header />
-          <main className="flex-1 p-6">{children}</main>
+    <html lang="en" className="h-full">
+      <body className={`${inter.variable} antialiased h-full overflow-hidden`}>
+        <div className="flex h-screen">
+          <Sidebar />
+          <div className="flex-1 flex flex-col min-w-0 overflow-hidden">
+            <Header />
+            <main className="flex-1 overflow-y-auto overflow-x-hidden py-6 px-10">{children}</main>
+          </div>
         </div>
       </body>
     </html>
